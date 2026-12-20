@@ -1,0 +1,6 @@
+{
+  "name": "CodeDesk",
+  "description": "A Windows-style desktop coding academy to learn programming from scratch with interactive lessons, live code exercises, and quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
