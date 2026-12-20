@@ -22,6 +22,7 @@ import { PlaygroundView } from './components/PlaygroundView';
 import { ProgressView } from './components/ProgressView';
 import { ShortcutsModal } from './components/ShortcutsModal';
 import { TaskbarDock } from './components/TaskbarDock';
+import { OfflineBanner } from './components/OfflineBanner';
 
 export default function App() {
   const [progress, setProgress] = useState<ProgressState>(() => loadProgress());
@@ -388,6 +389,8 @@ export default function App() {
         open={shortcutsOpen}
         onClose={() => setShortcutsOpen(false)}
       />
+
+      <OfflineBanner />
     </div>
   );
 }

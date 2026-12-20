@@ -9,6 +9,7 @@ import {
   X,
 } from 'lucide-react';
 import { WindowState } from '../types';
+import { InstallAppButton } from './InstallAppButton';
 
 interface TitleBarProps {
   sectionLabel: string;
@@ -85,7 +86,9 @@ export function TitleBar({
 
       {/* Right: Utility Controls + Authentic Windows Caption Buttons */}
       <div className="flex items-center h-full shrink-0">
-        <div className="flex items-center gap-1 pr-2">
+        <div className="flex items-center gap-1.5 pr-2">
+          <InstallAppButton />
+
           <button
             type="button"
             onClick={onOpenShortcuts}
